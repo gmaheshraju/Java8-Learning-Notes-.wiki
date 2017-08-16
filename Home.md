@@ -1,6 +1,8 @@
 Welcome to the Java8-Learning-Notes- wiki!
 
-Look at the code below
+Look at the code below(Student is a Java Class which has name,score,gradYear Fields and Paramaterized constructor)
+
+Logic to find highest scored student who graduated in the year 2013.
 
             List<Student> studentObj = new ArrayList<Student>();
 
