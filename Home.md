@@ -8,7 +8,7 @@ Logic to find highest score  of a student who graduated in the year 2013.
 
 		studentObj.add(new Student("Mahesh", "2013", 71.0));
 
-		studentObj.add(new Student("Rajesh", "2013", 89.0));
+		studentObj.add(new Student("Hansini", "2013", 89.0));
 
 		studentObj.add(new Student("Rajesh", "2013", 91.0));
 
