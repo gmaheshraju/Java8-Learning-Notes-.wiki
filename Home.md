@@ -28,7 +28,7 @@ Logic to find highest score  of a student who graduated in the year 2013.
 * Our for loop code controls the iteration
 * ofcourse, in serial order from beginning to end it will loop through
 * Not Thread safe
-* We are doing mutation of user defined variable in a loop(more chances of bugs,if you alter multiple variables in one method)
+* We are doing mutation of user defined variable in a loop(more chances of bugs,if this code executes by multiple threads at a time)
 * our business logic is stateful.
 
 
