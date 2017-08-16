@@ -22,3 +22,14 @@ Logic to find highest score  of a student who graduated in the year 2013.
 
 			}
 		}
+
+
+**Here is what is happening in the above(until java8).**
+* Our for loop code controls the iteration
+* ofcourse, in serial order from beginning to end it will loop through
+* Not Thread safe
+* We are doing mutation of user defined variable in a loop(more chances of bugs,if you alter multiple variables in one method)
+* our business logic is stateful.
+
+
+
